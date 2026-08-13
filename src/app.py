@@ -163,3 +163,24 @@ def signup_for_activity(activity_name: str, email: str):
     save_activities()
     
     return {"message": f"Successfully signed up {email} for {activity_name}"}
+
+
+@app.delete("/activities/{activity_name}/unregister")
+def unregister_from_activity(activity_name: str, email: str):
+    """Unregister a student from an activity"""
+    
+    # Validate activity exists
+    if activity_name not in activities:
+        raise HTTPException(status_code=404, detail="Activity not found")
+    
+    # Check if student is signed up
+    if email not in activities[activity_name]["participants"]:
+        raise HTTPException(status_code=400, detail=f"Student is not registered for {activity_name}")
+    
+    # Remove student from activity
+    activities[activity_name]["participants"].remove(email)
+    
+    # Save to file
+    save_activities()
+    
+    return {"message": f"Successfully unregistered {email} from {activity_name}"}
