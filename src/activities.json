@@ -1,0 +1,27 @@
+{
+  "Chess Club": {
+    "description": "Learn strategies and compete in chess tournaments",
+    "schedule": "Fridays, 3:30 PM - 5:00 PM",
+    "max_participants": 2,
+    "participants": [
+      "existing1@mergington.edu",
+      "existing2@mergington.edu"
+    ]
+  },
+  "Programming Class": {
+    "description": "Learn programming fundamentals",
+    "schedule": "Tuesdays and Thursdays, 3:30 PM - 4:30 PM",
+    "max_participants": 3,
+    "participants": [
+      "student1@mergington.edu"
+    ]
+  },
+  "Small Activity": {
+    "description": "Test activity with capacity of 1",
+    "schedule": "Monday, 2:00 PM - 3:00 PM",
+    "max_participants": 1,
+    "participants": [
+      "newstudent@mergington.edu"
+    ]
+  }
+}
